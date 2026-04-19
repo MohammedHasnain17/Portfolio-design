@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A.NOVA — AI Engineer Portfolio</title>
+  <link rel="stylesheet" href="index.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet" />
+  
+</head>
+<body>
+
+  <div id="cursor"></div>
+  <div id="cursor-ring"></div>
+
+  <div class="blob-container">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+  <div class="grid-bg"></div>
+  <div class="scanlines"></div>
+
+  <nav>
+    <div class="nav-logo">A.NOVA</div>
+    <ul class="nav-links">
+      <li><a href="#work">work</a></li>
+      <li><a href="#stack">stack</a></li>
+      <li><a href="#contact">contact</a></li>
+    </ul>
+    <div class="nav-badge">
+      <div class="status-dot"></div>
+      available for work
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- HERO -->
+    <div class="hero fade-in visible">
+      <div class="hero-eyebrow">
+        <span class="eyebrow-line"></span>
+        Full-Stack Engineer · AI Systems
+      </div>
+      <h1>
+        <span class="h1-plain">Building the</span>
+        <span class="h1-gradient">intelligence layer</span>
+        <span class="h1-plain">of tomorrow.</span>
+      </h1>
+      <p class="hero-desc">
+        I architect scalable AI-native systems — from real-time inference pipelines to distributed model serving infrastructure. Currently building at the intersection of LLMs and developer tooling.
+      </p>
+      <div class="hero-actions">
+        <button class="btn-primary">View Projects</button>
+        <button class="btn-secondary">
+          <div class="btn-border"></div>
+          Download CV
+        </button>
+      </div>
+    </div>
+
+    <!-- TERMINAL -->
+    <section style="padding-top: 0; border-top: none;" class="fade-in">
+      <div class="terminal">
+        <div class="terminal-bar">
+          <div class="dot dot-r"></div>
+          <div class="dot dot-y"></div>
+          <div class="dot dot-g"></div>
+          <span class="terminal-title">nova@system ~ zsh</span>
+        </div>
+        <div class="terminal-body">
+          <div><span class="t-prompt">➜ </span><span class="t-cmd">cat about.json</span></div>
+          <div class="t-output">{</div>
+          <div class="t-output">&nbsp;&nbsp;"name": <span class="t-val">"Alex Nova"</span>,</div>
+          <div class="t-output">&nbsp;&nbsp;"role": <span class="t-val">"Senior AI Engineer"</span>,</div>
+          <div class="t-output">&nbsp;&nbsp;"exp": <span class="t-val">"7 years"</span>,</div>
+          <div class="t-output">&nbsp;&nbsp;"focus": <span class="t-val">["LLMs", "MLOps", "Distributed Systems"]</span>,</div>
+          <div class="t-output">&nbsp;&nbsp;"status": <span class="t-success">"open_to_opportunities"</span></div>
+          <div class="t-output">}</div>
+          <div style="margin-top: 8px;"><span class="t-prompt">➜ </span><span class="t-cmd">./deploy.sh production</span></div>
+          <div class="t-success">✓ Build successful · 847ms · zero downtime<span class="cursor-blink"></span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="stack" class="fade-in">
+      <div class="section-label">
+        <span class="section-num">01</span>
+        <span>tech stack</span>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <div class="skill-icon">⬡</div>
+          <div class="skill-name">PyTorch / JAX</div>
+          <div class="skill-level">Expert</div>
+          <div class="skill-bar"><div class="skill-fill" style="width:95%"></div></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">◈</div>
+          <div class="skill-name">Kubernetes</div>
+          <div class="skill-level">Advanced</div>
+          <div class="skill-bar"><div class="skill-fill" style="width:88%"></div></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">⬟</div>
+          <div class="skill-name">Rust / Go</div>
+          <div class="skill-level">Proficient</div>
+          <div class="skill-bar"><div class="skill-fill" style="width:78%"></div></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">◉</div>
+          <div class="skill-name">LLM Infra</div>
+          <div class="skill-level">Expert</div>
+          <div class="skill-bar"><div class="skill-fill" style="width:92%"></div></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">⬢</div>
+          <div class="skill-name">React / Next.js</div>
+          <div class="skill-level">Advanced</div>
+          <div class="skill-bar"><div class="skill-fill" style="width:85%"></div></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">◎</div>
+          <div class="skill-name">Vector DBs</div>
+          <div class="skill-level">Expert</div>
+          <div class="skill-bar"><div class="skill-fill" style="width:90%"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="work" class="fade-in">
+      <div class="section-label">
+        <span class="section-num">02</span>
+        <span>selected work</span>
+      </div>
+      <div class="projects-grid">
+        <div class="project-card">
+          <div class="project-corner"></div>
+          <div class="project-tag">AI Infrastructure</div>
+          <div class="project-title">NeuralRoute</div>
+          <div class="project-desc">Distributed inference router for multi-modal LLMs. Reduced p99 latency by 68% through adaptive batching and speculative decoding.</div>
+          <div class="project-tech">
+            <span class="tech-pill">Rust</span>
+            <span class="tech-pill">vLLM</span>
+            <span class="tech-pill">gRPC</span>
+            <span class="tech-pill">Triton</span>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-corner"></div>
+          <div class="project-tag">Developer Tool</div>
+          <div class="project-title">ContextDB</div>
+          <div class="project-desc">Semantic memory layer for AI agents. Hybrid vector-graph retrieval with automatic context compression and relevance scoring.</div>
+          <div class="project-tech">
+            <span class="tech-pill">Python</span>
+            <span class="tech-pill">Qdrant</span>
+            <span class="tech-pill">Neo4j</span>
+            <span class="tech-pill">FastAPI</span>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-corner"></div>
+          <div class="project-tag">Platform</div>
+          <div class="project-title">Synthex</div>
+          <div class="project-desc">Real-time synthetic data generation platform. Trained on 40B tokens, powers fine-tuning pipelines for 200+ enterprise customers.</div>
+          <div class="project-tech">
+            <span class="tech-pill">JAX</span>
+            <span class="tech-pill">GCP</span>
+            <span class="tech-pill">dbt</span>
+            <span class="tech-pill">Kafka</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="fade-in">
+      <div class="section-label">
+        <span class="section-num">03</span>
+        <span>contact</span>
+      </div>
+      <div class="contact-inner">
+        <div class="contact-text">
+          <div class="contact-title">
+            <span style="color:#e2e8f0;">Let's build</span><br>
+            <span style="background: linear-gradient(135deg, var(--cyan), var(--violet)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">something new.</span>
+          </div>
+          <p class="contact-sub">Open to senior roles, consulting, and interesting open-source collaborations. Response within 24h.</p>
+          <div class="contact-links">
+            <a class="contact-link" href="mailto:alex@nova.dev"><span class="link-arrow">→</span> alex@nova.dev</a>
+            <a class="contact-link" href="https://github.com/alexnova" target="_blank"><span class="link-arrow">→</span> github.com/alexnova</a>
+            <a class="contact-link" href="https://linkedin.com/in/alexnova" target="_blank"><span class="link-arrow">→</span> linkedin.com/in/alexnova</a>
+          </div>
+        </div>
+
+        <div style="flex:1; min-width:220px; display:flex; flex-direction:column; gap:14px;">
+          <div class="info-card">
+            <div class="info-label">Current timezone</div>
+            <div style="font-family:'Syne',sans-serif; font-size:22px; font-weight:700; color:#e2e8f0;" id="clock">--:--:--</div>
+            <div style="font-size:11px; color:rgba(226,232,240,0.3); margin-top:4px;">UTC+5:30 · India</div>
+          </div>
+          <div class="info-card">
+            <div class="info-label">Availability</div>
+            <div style="display:flex; align-items:center; gap:8px; font-size:13px; color:#22c55e;">
+              <span style="width:8px; height:8px; border-radius:50%; background:#22c55e; box-shadow:0 0 8px #22c55e; animation:pulse 2s infinite; flex-shrink:0;"></span>
+              Open to new projects
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="footer-text">A.NOVA · Portfolio v3.2</div>
+    <div class="footer-copy">Built with precision · 2025</div>
+  </footer>
+  <script src="index.js"></script>
+
+</body>
+</html>
